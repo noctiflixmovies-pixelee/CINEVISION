@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#15051f" />
+    <title>CineHD+ TMDB</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app-shell">
+      <header class="site-header" id="siteHeader">
+        <div class="header-inner container">
+          <a class="brand" href="#/home" aria-label="Inicio CineHD+">
+            <span class="brand-mark" aria-hidden="true"><span></span></span>
+            <span class="brand-word">cinehd+</span>
+          </a>
+
+          <nav class="top-nav" aria-label="Navegación principal">
+            <a href="#/home" data-nav="home"><i class="fa-solid fa-house" aria-hidden="true"></i> Inicio</a>
+            <a href="#/series" data-nav="series"><i class="fa-solid fa-tv" aria-hidden="true"></i> Series</a>
+            <a href="#/peliculas" data-nav="peliculas"><i class="fa-solid fa-clapperboard" aria-hidden="true"></i> Películas</a>
+            <a href="#/estrenos" data-nav="estrenos"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> Estrenos</a>
+          </nav>
+
+          <form class="search-box" id="searchForm" autocomplete="off">
+            <input id="searchInput" type="search" placeholder="¿Qué deseas ver?" aria-label="Buscar películas y series" />
+            <button type="submit" aria-label="Buscar">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            </button>
+          </form>
+        </div>
+      </header>
+
+      <main id="app" tabindex="-1"></main>
+
+      <nav class="bottom-nav" aria-label="Navegación móvil">
+        <a href="#/home" data-nav="home"><i class="fa-solid fa-house" aria-hidden="true"></i><span>Inicio</span></a>
+        <a href="#/series" data-nav="series"><i class="fa-solid fa-tv" aria-hidden="true"></i><span>Series</span></a>
+        <a href="#/peliculas" data-nav="peliculas"><i class="fa-solid fa-clapperboard" aria-hidden="true"></i><span>Películas</span></a>
+        <a href="#/estrenos" data-nav="estrenos"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i><span>Estrenos</span></a>
+      </nav>
+
+      <div class="modal" id="trailerModal" aria-hidden="true" role="dialog" aria-label="Trailer">
+        <button class="modal-close" id="closeModal" aria-label="Cerrar trailer"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+        <div class="modal-frame" id="modalFrame"></div>
+      </div>
+
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
